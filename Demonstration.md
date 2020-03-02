@@ -22,4 +22,4 @@ Index:5
 ![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/screencapture-127-0-0-1-3000-photo-index-5-2020-02-28-13_19_07.png)
 
 Index:6
-![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/screencapture-127-0-0-1-3000-user-index-2020-02-28-13_20_36.png)
+![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/screencapture-127-0-0-1-3000-photo-index-6-2020-02-28-13_19_16.png)
