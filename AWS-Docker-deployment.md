@@ -4,7 +4,9 @@
 The main purpose of doing this project is to deploy photo sharing website on Amazon web service EC2. Docker is used for creating packages for cross environments. Rather then these how to deploy rails application into cloud and learn to use docker deployment are key take away from this project.
 
 Project Link: https://github.com/shahapurva2610/WebSystem_R1
+
 Docker Hub Link: https://hub.docker.com/repository/docker/apurva2610/my_photosite
+
 Youtube Link:
 
 Regarding Docker: Initially , we read all the commands that are used for build the image , display the images and run the image. Later, we created id in the docker hub which only accepting the college emails. They are not sending verification code to personal emails.Later we also went through how to install docker in local system as well as in AWS EC2.We also discussed about issues that we are got while working with docker.I wrote docker file and docker-compose.yaml files where I specified all the dependencies that are required for application to run. Then I build image and pushed it to docker hub by creating a repository. I installed docker in aws ec2 ubuntu server and pulled the repository and ran the application.
@@ -65,5 +67,7 @@ Answer: When an instance stops running your data is lost hence we create image s
 I16
 
 ## Section 6: Special issue 2
+what happens when you reboot an instance and what can you do?
+Answer: It's change its ip address. The solution to this is creating Elastic IPs. In EC2 we can create elastic IPs and allocate them to one instance. This way we can have the same IP even if the Instance stops or reboots.
 I17
 I18
