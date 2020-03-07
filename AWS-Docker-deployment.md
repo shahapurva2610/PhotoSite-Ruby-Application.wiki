@@ -51,8 +51,8 @@ Using these commands we install docker onto the instance and then pull it from t
 ![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/11.PNG)
 ![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/12.PNG)
 ![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/13.PNG)
-![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/14.PNG)
-![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/15.PNG)
+![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/14.png)
+![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/15.png)
 
 ## Section 3:
 
