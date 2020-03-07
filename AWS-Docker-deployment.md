@@ -13,8 +13,9 @@ Regarding Docker: Initially , we read all the commands that are used for build t
 
 ## Section 2: Demonstration of Application working
 First of all I gave follwing commands to create the image:
-I1
-I2
+
+![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/1.PNG)
+![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/2.PNG)
 
 We use the following commands to push the created image to the docker hub repository
 
@@ -28,16 +29,16 @@ We use the following commands to push the created image to the docker hub reposi
 
 5.docker push name/repository
 
-I3
-I4
+![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/3.PNG)
+![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/4.PNG)
 
 Then I created Amazon Instance:
-I5
-I6
-I7
-I8
-I9
-I10
+![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/5.PNG)
+![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/6.PNG)
+![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/7.PNG)
+![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/8.PNG)
+![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/9.PNG)
+![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/10.PNG)
 
 Using these commands we install docker onto the instance and then pull it from the docker hub
 
@@ -47,11 +48,11 @@ Using these commands we install docker onto the instance and then pull it from t
 
 3.docker pull name/repository
 
-I11
-I12
-I13
-I14
-I15
+![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/11.PNG)
+![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/12.PNG)
+![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/13.PNG)
+![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/14.PNG)
+![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/15.PNG)
 
 ## Section 3:
 
@@ -64,10 +65,12 @@ YouTube Link:
 ## Section 5: Special issue 1
 What happens when instance stop working?
 Answer: When an instance stops running your data is lost hence we create image so that the data is not lost and can be retained for that instance.
-I16
+
+![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/16.PNG)
 
 ## Section 6: Special issue 2
 what happens when you reboot an instance and what can you do?
 Answer: It's change its ip address. The solution to this is creating Elastic IPs. In EC2 we can create elastic IPs and allocate them to one instance. This way we can have the same IP even if the Instance stops or reboots.
-I17
-I18
+
+![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/17.PNG)
+![](https://github.com/shahapurva2610/WebSystem_R1/blob/master/app/assets/images/18.PNG)
